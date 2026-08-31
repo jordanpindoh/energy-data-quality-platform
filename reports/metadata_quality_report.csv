@@ -1,0 +1,15 @@
+rule_id,name,dimension,severity,action,passed,failed,total,failure_rate_pct,status,message
+DQ001,Empty columns,Schema,HIGH,REMOVE_COLUMN,12,4,16,25.0,FAIL,"4 colonne(s) entièrement vide(s): ['Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15']"
+DQ002,ID completeness,Completeness,CRITICAL,REJECT_ROW,175,0,175,0.0,PASS,0 ID manquant(s).
+DQ003,ID uniqueness,Uniqueness,CRITICAL,REJECT_ROW,175,0,175,0.0,PASS,0 ID dupliqué(s).
+DQ004,Duplicate rows,Uniqueness,HIGH,REJECT_ROW,175,0,175,0.0,PASS,0 ligne(s) dupliquée(s).
+DQ005,Valid timestamps,Validity,CRITICAL,REJECT_ROW,175,0,175,0.0,PASS,0 ligne(s) avec timestamp invalide.
+DQ006,Temporal consistency,Consistency,CRITICAL,REJECT_ROW,175,0,175,0.0,PASS,0 période(s) temporelle(s) incohérente(s).
+DQ007,Geographic completeness,Completeness,MEDIUM,FLAG_ROW,174,1,175,0.57,WARNING,1 installation(s) avec coordonnées géographiques incomplètes.
+DQ008,Latitude validity,Validity,HIGH,FLAG_ROW,175,0,175,0.0,PASS,0 installation(s) avec latitude invalide.
+DQ009,Longitude validity,Validity,HIGH,FLAG_ROW,175,0,175,0.0,PASS,0 installation(s) avec longitude invalide.
+DQ010,DC capacity positivity,Validity,HIGH,REJECT_ROW,175,0,175,0.0,PASS,0 capacité(s) DC invalide(s).
+DQ011,AC capacity positivity,Validity,HIGH,REJECT_ROW,175,0,175,0.0,PASS,0 capacité(s) AC invalide(s).
+DQ012,Tilt validity,Validity,MEDIUM,FLAG_ROW,175,0,175,0.0,PASS,0 inclinaison(s) invalide(s).
+DQ013,Azimuth validity,Validity,MEDIUM,FLAG_ROW,175,0,175,0.0,PASS,0 azimut(s) invalide(s).
+DQ014,Annual yield positivity,Validity,MEDIUM,FLAG_ROW,175,0,175,0.0,PASS,0 rendement(s) annuel(s) invalide(s).

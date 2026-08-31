@@ -1,0 +1,2 @@
+run_timestamp_utc,dataset,total_rules,pass_rules,warning_rules,failed_rules,critical_rules,high_rules,medium_rules,low_rules,quality_score_pct,global_status
+2026-08-19T13:24:26.445325+00:00,metadata.csv,14,12,1,1,4,6,4,0,98.34,FAIL

@@ -1,0 +1,6 @@
+pandas
+duckdb==1.5.5
+sqlalchemy==2.0.52
+streamlit==1.62.0
+plotly==7.0.0
+pytest==9.1.1
